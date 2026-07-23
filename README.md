@@ -4,6 +4,10 @@
 - Todd E. Clark (Johns Hopkins University, Federal Reserve Bank of Cleveland)
 - Elmar Mertens (European Central Bank)
 
+## Files
+- [paper (pdf)](CManalyticalETpaper.pdf)
+- [supplementary appendix (pdf)](CManalyticalETonlineappx.pdf)
+
 ## Disclaimer
 The views expressed herein are solely those of the authors and do not necessarily reflect the views of the European Central Bank, the Eurosystem, the Federal Reserve Bank of Cleveland, or the Federal Reserve System.
 
